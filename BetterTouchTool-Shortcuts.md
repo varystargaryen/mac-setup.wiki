@@ -1,4 +1,4 @@
-Shortcut Action - Shortcut Notes
+# Shortcut Action - Shortcut Notes
 ⌥⌃→ - Maximize Window Right
 
 ⌥⌃← - Maximize Window Left
